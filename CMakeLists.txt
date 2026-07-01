@@ -9,7 +9,6 @@ add_executable(RubiksCube main.cpp
         Model/RubiksCube3dArray.cpp
         Model/RubiksCube1dArray.cpp
         Model/RubiksCubeBitboard.cpp
-        Model/PatternDatabase/PatternDatabase.h
         Solver/BFSSolver.h
         Solver/DFSSolver.h
         Solver/IDAstarSolver.h
